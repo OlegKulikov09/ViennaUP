@@ -1,0 +1,11 @@
+fastapi
+folium
+google-generativeai
+openai
+paddleocr
+paddlepaddle
+pillow
+python-dotenv
+python-multipart
+ultralytics
+uvicorn[standard]
